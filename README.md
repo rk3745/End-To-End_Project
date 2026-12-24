@@ -34,7 +34,7 @@ It is built with a proper **modular, production-ready pipeline** structure used 
 | :--- | :--- |
 | **Language** | Python |
 | **Web Framework** | Streamlit |
-| **Machine Learning** | Scikit-learn, Logistic Regression, Random Forest |
+| **Machine Learning** | Scikit-learn, Linear Regression, Random Forest Regressor |
 | **Data Handling** | Pandas, NumPy |
 | **Visualization** | Matplotlib, Seaborn |
 | **Evaluation Matrix** | MAE, R2 Score |
