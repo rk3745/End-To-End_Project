@@ -32,11 +32,11 @@ It is built with a proper **modular, production-ready pipeline** structure used 
 
 | Category | Tools Used |
 | :--- | :--- |
-| **Language** | Python 3.10 |
+| **Language** | Python |
 | **Web Framework** | Streamlit |
-| **Machine Learning** | Scikit-learn, XGBoost, CatBoost |
+| **Machine Learning** | Scikit-learn, Logistic Regression, Random Forest |
 | **Data Handling** | Pandas, NumPy |
 | **Visualization** | Matplotlib, Seaborn |
+| **Evaluation Matrix** | MAE, R2 Score |
 | **Deployment** | Streamlit Cloud, GitHub |
 
-## 📂 Project Structure
